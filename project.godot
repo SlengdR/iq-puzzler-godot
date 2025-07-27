@@ -15,6 +15,10 @@ run/main_scene="uid://bti7xlsekuqp8"
 config/features=PackedStringArray("4.4", "C#", "GL Compatibility")
 config/icon="res://icon.svg"
 
+[autoload]
+
+IqPuzzlerEngine="*res://IqPuzzlerEngine/IqPuzzlerEngine.cs"
+
 [display]
 
 window/size/viewport_width=480
