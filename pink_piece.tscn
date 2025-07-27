@@ -1,0 +1,39 @@
+[gd_scene load_steps=2 format=3 uid="uid://drpk2mxckj26h"]
+
+[ext_resource type="PackedScene" uid="uid://xojeqkgt8sr7" path="res://piece.tscn" id="1_kcba3"]
+
+[node name="Piece" instance=ExtResource("1_kcba3")]
+_color = Color(1, 0.411765, 0.705882, 1)
+
+[node name="CollisionShape2D" type="CollisionPolygon2D" parent="Area2D" index="0"]
+polygon = PackedVector2Array(-5, -5, 15, -5, 15, 5, 35, 5, 35, 15, 5, 15, 5, 5, -5, 5)
+
+[node name="ColorRect" type="ColorRect" parent="PieceElements" index="0"]
+offset_left = -5.0
+offset_top = -5.0
+offset_right = 5.0
+offset_bottom = 5.0
+
+[node name="ColorRect2" type="ColorRect" parent="PieceElements" index="1"]
+offset_left = 5.0
+offset_top = -5.0
+offset_right = 15.0
+offset_bottom = 5.0
+
+[node name="ColorRect3" type="ColorRect" parent="PieceElements" index="2"]
+offset_left = 5.0
+offset_top = 5.0
+offset_right = 15.0
+offset_bottom = 15.0
+
+[node name="ColorRect4" type="ColorRect" parent="PieceElements" index="3"]
+offset_left = 15.0
+offset_top = 5.0
+offset_right = 25.0
+offset_bottom = 15.0
+
+[node name="ColorRect5" type="ColorRect" parent="PieceElements" index="4"]
+offset_left = 25.0
+offset_top = 5.0
+offset_right = 35.0
+offset_bottom = 15.0

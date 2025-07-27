@@ -1,0 +1,194 @@
+[gd_scene load_steps=4 format=3 uid="uid://bti7xlsekuqp8"]
+
+[ext_resource type="PackedScene" uid="uid://bagpo3a63kxjf" path="res://board_element.tscn" id="1_p0ybc"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_p0ybc"]
+size = Vector2(110, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_psm7c"]
+size = Vector2(24, 50)
+
+[node name="Board" type="Node2D"]
+
+[node name="BoardElements" type="Node2D" parent="."]
+
+[node name="BoardElement" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(6, 7)
+
+[node name="BoardElement2" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(16, 7)
+
+[node name="BoardElement3" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(26, 7)
+
+[node name="BoardElement4" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(36, 7)
+
+[node name="BoardElement5" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(46, 7)
+
+[node name="BoardElement6" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(56, 7)
+
+[node name="BoardElement7" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(66, 7)
+
+[node name="BoardElement8" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(76, 7)
+
+[node name="BoardElement9" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(86, 7)
+
+[node name="BoardElement10" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(96, 7)
+
+[node name="BoardElement11" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(106, 7)
+
+[node name="BoardElement12" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(6, 17)
+
+[node name="BoardElement13" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(16, 17)
+
+[node name="BoardElement14" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(26, 17)
+
+[node name="BoardElement15" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(36, 17)
+
+[node name="BoardElement16" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(46, 17)
+
+[node name="BoardElement17" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(56, 17)
+
+[node name="BoardElement18" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(66, 17)
+
+[node name="BoardElement19" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(76, 17)
+
+[node name="BoardElement20" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(86, 17)
+
+[node name="BoardElement21" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(96, 17)
+
+[node name="BoardElement22" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(106, 17)
+
+[node name="BoardElement23" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(6, 27)
+
+[node name="BoardElement24" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(16, 27)
+
+[node name="BoardElement25" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(26, 27)
+
+[node name="BoardElement26" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(36, 27)
+
+[node name="BoardElement27" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(46, 27)
+
+[node name="BoardElement28" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(56, 27)
+
+[node name="BoardElement29" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(66, 27)
+
+[node name="BoardElement30" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(76, 27)
+
+[node name="BoardElement31" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(86, 27)
+
+[node name="BoardElement32" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(96, 27)
+
+[node name="BoardElement33" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(106, 27)
+
+[node name="BoardElement34" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(6, 37)
+
+[node name="BoardElement35" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(16, 37)
+
+[node name="BoardElement36" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(26, 37)
+
+[node name="BoardElement37" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(36, 37)
+
+[node name="BoardElement38" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(46, 37)
+
+[node name="BoardElement39" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(56, 37)
+
+[node name="BoardElement40" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(66, 37)
+
+[node name="BoardElement41" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(76, 37)
+
+[node name="BoardElement42" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(86, 37)
+
+[node name="BoardElement43" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(96, 37)
+
+[node name="BoardElement44" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(106, 37)
+
+[node name="BoardElement45" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(6, 47)
+
+[node name="BoardElement46" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(16, 47)
+
+[node name="BoardElement47" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(26, 47)
+
+[node name="BoardElement48" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(36, 47)
+
+[node name="BoardElement49" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(46, 47)
+
+[node name="BoardElement50" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(56, 47)
+
+[node name="BoardElement51" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(66, 47)
+
+[node name="BoardElement52" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(76, 47)
+
+[node name="BoardElement53" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(86, 47)
+
+[node name="BoardElement54" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(96, 47)
+
+[node name="BoardElement55" parent="BoardElements" instance=ExtResource("1_p0ybc")]
+position = Vector2(106, 47)
+
+[node name="Area2D" type="Area2D" parent="."]
+collision_layer = 2
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+position = Vector2(61, 68)
+shape = SubResource("RectangleShape2D_p0ybc")
+
+[node name="Area2D2" type="Area2D" parent="."]
+collision_layer = 2
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D2"]
+position = Vector2(129, 32)
+shape = SubResource("RectangleShape2D_psm7c")

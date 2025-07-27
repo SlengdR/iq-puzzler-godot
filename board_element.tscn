@@ -1,0 +1,27 @@
+[gd_scene load_steps=3 format=3 uid="uid://bagpo3a63kxjf"]
+
+[ext_resource type="Script" uid="uid://doukm26jvxoqa" path="res://board_element.gd" id="1_ig38y"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ig38y"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0, 0, 0, 1)
+
+[node name="BoardElement" type="Node2D"]
+script = ExtResource("1_ig38y")
+
+[node name="Pieces" type="Node2D" parent="."]
+unique_name_in_owner = true
+
+[node name="Panel" type="Panel" parent="."]
+unique_name_in_owner = true
+offset_right = 10.0
+offset_bottom = 10.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_ig38y")
+
+[connection signal="gui_input" from="Panel" to="." method="_on_panel_gui_input"]
+[connection signal="mouse_entered" from="Panel" to="." method="_on_area_2d_mouse_entered"]
+[connection signal="mouse_exited" from="Panel" to="." method="_on_area_2d_mouse_exited"]
