@@ -22,6 +22,5 @@ offset_right = 10.0
 offset_bottom = 10.0
 theme_override_styles/panel = SubResource("StyleBoxFlat_ig38y")
 
-[connection signal="gui_input" from="Panel" to="." method="_on_panel_gui_input"]
 [connection signal="mouse_entered" from="Panel" to="." method="_on_area_2d_mouse_entered"]
 [connection signal="mouse_exited" from="Panel" to="." method="_on_area_2d_mouse_exited"]

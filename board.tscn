@@ -13,6 +13,7 @@ size = Vector2(24, 50)
 script = ExtResource("1_psm7c")
 
 [node name="BoardElements" type="Node2D" parent="."]
+unique_name_in_owner = true
 
 [node name="BoardElement" parent="BoardElements" instance=ExtResource("1_p0ybc")]
 position = Vector2(6, 7)

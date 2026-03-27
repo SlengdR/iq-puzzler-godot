@@ -6,6 +6,8 @@ var solve_label_text: String :
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	%SolveLabel.text = solve_label_text
+	for board_element: BoardElement in %BoardElements.get_children():
+		pass
 
 func _process(delta: float) -> void:
 	%SolveLabel.text = solve_label_text
